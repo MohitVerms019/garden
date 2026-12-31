@@ -1,0 +1,15 @@
+# Backups & temp files
+*.bak
+*.tmp
+
+# Unused raw/old assets
+assets/main_preloader_orig.mp4
+assets/preloader.mp4
+assets/bench/
+assets/bird-orange/
+assets/cloud/source/
+assets/hummingbird/source/
+
+# OS files
+Thumbs.db
+.DS_Store
